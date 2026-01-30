@@ -1,0 +1,13 @@
+sklearn > 1.5.0
+
+matplotlib
+
+numpy
+
+pandas
+
+pylab
+
+scipy
+
+mpl_toolkits
